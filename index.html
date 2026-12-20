@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        
+	body {
+    	background: #f4fbf7;
+    	color: #234638;
+    	font-family: Arial, sans-serif;
+    	line-height: 1.6;
+	    margin: 0;
+	}
+	
+	header {
+    	display: flex;
+    	justify-content: space-between;
+    	align-items: center;
+   		padding: 20px 10%;
+    	background: #ffffff;
+    	position: sticky;
+    	top: 0;
+    	box-shadow: 0 2px 10px #176b5015;
+	}
+
+	header h2,
+	.section-title {
+    	color: #176B50;
+	}
+
+	nav a {
+    	color: #234638;
+    	text-decoration: none;
+	    margin-left: 20px;
+	}
+
+	nav a:hover {
+    	color: #176B50;
+	}
+
+	section {
+    	padding: 80px 10%;
+	}
+
+	.home {
+    	min-height: 85vh;
+    	display: flex;
+    	flex-direction: column;
+    	justify-content: center;
+    	background: linear-gradient(135deg, #f4fbf7, 		#d9f3e7);
+	}
+
+	.home h1 {
+   		font-size: 48px;
+	}
+
+	.home h1 span {
+    	color: #176B50;
+	}
+
+.home p,
+.about p,
+.project p,
+.contact p {
+    color: #527464;
+}
+
+.btn {
+    display: inline-block;
+    background: #176B50;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #10543D;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.skills-container,
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill,
+.project {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1 1 200px;
+    box-shadow: 0 4px 15px #176b5015;
+}
+
+.skill {
+    text-align: center;
+    color: #176B50;
+    font-weight: bold;
+}
+
+.project h3 {
+    color: #176B50;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #176B50;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 14px;
+    }
+
+    .home h1 {
+        font-size: 36px;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>MyPortfolio</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#tools">Tools</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <h1>Hello, I'm <span>Parash Bachhar</span></h1>
+        <p>I'm a Computer Engineering Student interested in AI/ML, Web Development and Software Engineering.</p>
+        <p>Welcome to my personal portfolio website!</p>
+    
+        <div>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            Hi! I'm Parash Bachhar. I'm passionate about AI/ML, technologies,
+            web development, and creating beautiful digital experiences.
+            I enjoy learning new skills and building creative projects.
+
+
+                <h4 class="section-title">Personal Details</h4>
+
+    <div class="personal-container">
+        <div class="detail">
+            <strong>Full Name:</strong>
+            <span>Parash Bachhar</span>
+        </div>
+
+        <div class="detail">
+            <strong>Age:</strong>
+            <span>22</span>
+        </div>
+
+        <div class="detail">
+            <strong>Gender:</strong>
+            <span>Male</span>
+        </div>
+
+        <div class="detail">
+            <strong>Nationality:</strong>
+            <span>Nepali</span>
+        </div>
+
+        <div class="detail">
+            <strong>Address:</strong>
+            <span>Kathmandu, Nepal</span>
+        </div>
+
+        <div class="detail">
+            <strong>Marital Status:</strong>
+            <span>Single</span>
+        </div>
+
+        <div class="detail">
+            <strong>Languages:</strong>
+            <span>Nepali, English, Hindi, Maithili</span>
+        </div>
+    </div>
+
+        </p>
+    </section>
+
+
+        <section id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">UI/UX Design</div>
+            <div class="skill">Python</div>
+            <div class="skill">Scikit-learn</div>
+            <div class="skill">TensorFlow</div>
+            <div class="skill">Pandas</div>
+            <div class="skill">NumPy</div>
+            <div class="skill">Matplotlib</div>
+            <div class="skill">SQL</div>
+
+
+        </div>
+    </section>
+
+    <section id="experience">
+    <h2 class="section-title">Education & Experience</h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>My Education</h3>
+            <p>Bachelor's Degree in Computer Engineering</p>
+            <p>Kantipur City College, Purbanchal University</p>
+            <p>2022 - Present</p>
+        </div>
+
+
+
+        <div class="project">
+            <h3>My Experience</h3>
+            <p>Agentic AI Developer Intern</p>
+            <p>NexLevr</p>
+            <p>Dec 2026 - Jan 2026</p>
+        </div>
+
+    </div>
+</section>
+
+
+    <section id="tools">
+    <h2 class="section-title">Technologies & Tools</h2>
+
+    <div class="skills-container">
+        <div class="skill">Git</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">VS Code</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Bootstrap</div>
+        <div class="skill">Google Collab</div>
+        <div class="skill">Jupyter Notebook</div>
+        <div class="skill">Docker</div>
+        <div class="skill">Ollama</div>
+        <div class="skill">VirtualBox</div>
+        <div class="skill">Linux</div>
+        <div class="skill">kali Linux</div>
+        <div class="skill">Cisco Packet Tracer</div>
+        <div class="skill">WireShark</div>
+    </div>
+</section>
+
+
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-container">
+
+            <div class="project">
+                <h3>Next Word Prediction using LSTM</h3>
+                <p>Developed an LSTM-based next-word prediction model using 5,700+ words and a vocabulary of 1,500+ words, predicting the next word based on probabilistic scores.</p>
+            </div>
+
+            <div class="project">
+                <h3>Student Evaluation System using ML</h3>
+                <p>Developed an ML system to evaluate student performance using attendance, assignments, tests, mid-exams, and pre-board scores, with performance charts and alerts for weak students.</p>
+            </div>
+
+            <div class="project">
+                <h3>Ethereum Blockchain Fraud Detection</h3>
+                <p>Developed a machine learning-based system to detect fraudulent and legitimate Ethereum blockchain transactions through data analysis, feature engineering, and classification algorithms.</p>
+            </div>
+
+            <div class="project">
+                <h3>local-ai-price-assistant</h3>
+                <p>A simple AI-powered product price lookup tool built with Python and Ollama. Demonstrates AI function calling by allowing a local AI model to retrieve product prices from a JSON database.</p>
+            </div>
+
+            <div class="project">
+                <h3>daily-trends-digest-agent</h3>
+                <p>A local AI news agent that reads five RSS feeds, deduplicates articles, asks an Ollama model to select and summarize five stories, generates brand-specific post ideas, validates source links, and saves a Markdown digest.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <p>Email: parashbachhar01@gmail.com</p>
+        <p>Phone: +977 9809123747</p>
+        <p>Location: Kathmandu, Nepal</p>
+        <a href="mailto:parashbachhar01@gmail.com" class="btn">
+            Send Me an Email
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Parash Bachhar. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
